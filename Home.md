@@ -1,3 +1,3 @@
 Welcome to the anagrams wiki!
 
-# See [[Pages|_pages]]
+# See [[pages|_pages]] [pages](_pages)
