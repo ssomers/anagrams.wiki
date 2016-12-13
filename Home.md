@@ -1,3 +1,3 @@
 Welcome to the anagrams wiki!
 
-# See [Pages](https://github.com/arduino/Arduino/wiki/_pages)
+# See [Pages](https://github.com/ssomers/anagrams/wiki/_pages)
