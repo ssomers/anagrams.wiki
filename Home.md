@@ -1,3 +1,5 @@
 Welcome to the anagrams wiki!
 
-# See [pages](_pages)
+Nothing to see here, just testing the github wiki.
+
+Here's a [list of pages](_pages).
